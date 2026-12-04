@@ -1,7 +1,7 @@
-# Three.js miner with focused first drafts
+# Three.js miner with gated rewrites
 
-For each prompt image the competition witness supplies opening drafts that each stress a different aspect. The
-renders are compared with the image and the best drafts are refined round by round within the per-prompt limits.
+Each prompt image gets one draft through the competition witness, which is rendered, compared with the image and
+rewritten over up to nineteen gated rounds, each rewrite listing the differences first, before one module is returned.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
