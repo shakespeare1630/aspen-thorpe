@@ -1,7 +1,7 @@
 # Three.js miner with gated rewrites
 
 Each prompt image gets one draft through the competition witness, which is rendered, compared with the image and
-rewritten over up to nineteen gated rounds, each rewrite listing the differences first, before one module is returned.
+rewritten over gated rounds, each rewrite listing the differences first, within the round's cost limit.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
